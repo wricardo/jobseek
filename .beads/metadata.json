@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "jobseek",
+  "project_id": "e84f65c8-1c27-4bf0-b1c1-1ad325fb2198"
+}
