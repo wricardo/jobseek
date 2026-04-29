@@ -1,0 +1,15 @@
+extend type Query {
+  jobs(limit: Int): [Job!]!
+  job(id: ID!): Job
+}
+
+extend type Mutation {
+  createJob(title: String!, job_description: String!): Job!
+}
+
+type Job {
+  id: ID!
+  title: String!
+  job_description: String!
+  reports(limit: Int): [JobFitReport!]! @goField(forceResolver: true)
+}

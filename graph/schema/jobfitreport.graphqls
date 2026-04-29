@@ -1,0 +1,18 @@
+extend type Query {
+  jobFitReports: [JobFitReport!]!
+}
+
+extend type Mutation {
+  createJobFitReport(job_id: ID!, candidate_id: ID!): JobFitReport!
+}
+
+type JobFitReport {
+  id: ID!
+  score: Int!
+  details_txt: String!
+  years_exp_match: Boolean!
+  job_id: ID!
+  job: Job! @goField(forceResolver: true)
+  candidate_id: ID!
+  candidate: Candidate! @goField(forceResolver: true)
+}

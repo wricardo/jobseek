@@ -1,0 +1,10 @@
+extend type Mutation {
+  createCandidate(name: String!, resume_txt: String!): Candidate!
+}
+
+type Candidate {
+  id: ID!
+  name: String!
+  resume_txt: String!
+  oneliner: String! @goField(forceResolver: true)
+}
